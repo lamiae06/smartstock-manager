@@ -1,0 +1,202 @@
+body{
+    background-color: #fff8f0;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    animation: fadePage 0.8s ease-in-out;
+}
+fieldset{
+    width: 500px;
+    height: 500px;
+    background-color: white;
+    border: 2px ,solid ,orange;
+    border-radius: 12px;
+    box-shadow: 4px 4px 4px rgb(255, 214, 137);
+    padding: 35px;
+    animation: popIn 0.7s ease;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    
+}
+fieldset:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(255, 165, 0, 0.25);
+}
+
+label{
+    font-weight: solid;
+    color: #333;
+    display: block;
+}
+input, select{
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px;
+    border: 1px solid grey;
+    border-radius: 6px;
+    margin-bottom:16px;
+    outline: none;
+    transition: all 0.3s ease;
+    animation: fadeUp 0.5s ease;
+}
+button{
+    background-color: #e67e22;
+    color: white;
+    width: 100%;
+    padding: 6px;
+    border-radius: 6px;
+    border:2px solid #e67e22;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+input:focus,
+select:focus {
+    border-color: #e67e22;
+    box-shadow: 0 0 8px rgba(230, 126, 34, 0.3);
+}
+legend {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #e67e22;
+    padding: 0 10px;
+     animation: fadeDown 0.6s ease;
+}
+button:hover{
+    background-color: #ca6f1e;
+    transform: scale(1.03);
+    box-shadow: 0 6px 15px rgba(230, 126, 34, 0.3);
+}
+.erreur1{
+    color: red;
+    font-weight: 0,85em;
+     animation: shake 0.3s ease;
+}
+.erreur2{
+    color: red;
+    font-weight: 0,85em;
+     animation: shake 0.3s ease;
+}
+.erreur3{
+    color: red;
+    font-weight: 0,85em;
+     animation: shake 0.3s ease;
+}
+.erreur4{
+    color: red;
+    font-weight: 0,85em;
+     animation: shake 0.3s ease;
+}
+input:focus,
+select:focus {
+    border-color: #e67e22;
+    box-shadow: 0 0 8px rgba(230, 126, 34, 0.3);
+    transform: scale(1.01);
+}
+@keyframes fadePage {
+    from {
+        opacity: 0;
+        background-color: #fff2e0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes popIn {
+    from {
+        transform: scale(0.95);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-3px); }
+    50% { transform: translateX(3px); }
+    75% { transform: translateX(-2px); }
+    100% { transform: translateX(0); }
+}
+table{
+    width: 80%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    animation: fadeUp 0.6s ease;
+}
+
+th{
+    background-color: #e67e22;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+td{
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    color: #333;
+}
+
+tr:hover{
+    background-color: #fff3e6;
+    transition: 0.3s;
+}
+
+tr.rupture{
+    background-color: #ffe0e0 !important;
+}
+
+p{
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    background: white;
+    padding: 10px 15px;
+    border-radius: 10px;
+    margin: 6px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    animation: fadeUp 0.5s ease;
+}
